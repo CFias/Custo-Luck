@@ -1,0 +1,17 @@
+.home-container {
+    min-height: 90vh;
+    width: 100vw;
+}
+
+.home-content {
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.home-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}

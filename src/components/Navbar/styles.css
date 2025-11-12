@@ -1,0 +1,48 @@
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  background-color: #333;
+  color: white;
+  width: 100%;
+  position: fixed; /* <- fixa o navbar no topo da tela */
+  top: 0; /* <- garante que fique colado no topo */
+  left: 0; /* <- evita deslocamentos laterais */
+  z-index: 1000; /* <- impede que outros elementos fiquem por cima */
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  width: 65%;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.logo-nav {
+  font-size: 1rem;
+  font-weight: bold;
+  width: 40px;
+}
+
+.links-nav {
+  display: flex;
+  align-items: center;
+}
+
+
+.navbar-item {
+  margin-right: 1rem;
+}
+
+.item-nav {
+  color: white;
+  text-decoration: none;
+  transition: 250ms;
+}
+
+.item-nav:hover {
+  color: rgb(159, 185, 159);
+}
